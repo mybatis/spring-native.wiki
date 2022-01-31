@@ -185,6 +185,8 @@ public class MybatisSampleApplication {
 
 Run a created application using the Spring Boot Maven Plugin.
 
+#### Using spring-boot:run
+
 ```
 $ ./mvnw spring-boot:run
 2022-01-31 12:37:31.090  INFO 48697 --- [           main] o.s.nativex.NativeListener               : AOT mode disabled
@@ -202,6 +204,8 @@ $ ./mvnw spring-boot:run
 1,San Francisco,CA,US
 ...
 ```
+
+#### Using native-image and executable jar
 
 Also, you can package to a native-image and a jar file as follow:
 
