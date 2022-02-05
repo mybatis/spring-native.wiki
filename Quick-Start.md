@@ -7,6 +7,8 @@ You need to install [GraalVM](https://github.com/graalvm/graalvm-ce-builds/relea
 * `JAVA_HOME`
 * `GRAALVM_HOME`
 
+### Build on Docker container
+
 Also, you can use the Docker container for building following demo application.
 
 > **NOTE:**
