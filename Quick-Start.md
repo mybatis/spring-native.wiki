@@ -206,7 +206,10 @@ Run a created application using the Spring Boot Maven Plugin.
 #### Using spring-boot:run
 
 ```
-$ ./mvnw spring-boot:run
+./mvnw spring-boot:run
+```
+
+```
 2022-01-31 12:37:31.090  INFO 48697 --- [           main] o.s.nativex.NativeListener               : AOT mode disabled
 
   .   ____          _            __ _ _
@@ -228,13 +231,16 @@ $ ./mvnw spring-boot:run
 Also, you can package to a native-image and a jar file as follow:
 
 ```
-$ ./mvnw package -Pnative -DskipTests
+./mvnw package -Pnative -DskipTests
 ```
 
 Run with native-image as follow:
 
 ```
-$ ./target/mybatis-sample
+./target/mybatis-sample
+```
+
+```
 2022-01-31 12:33:29.617  INFO 48665 --- [           main] o.s.nativex.NativeListener               : AOT mode enabled
 
   .   ____          _            __ _ _
@@ -254,7 +260,10 @@ $ ./target/mybatis-sample
 Run with executable jar as follow:
 
 ```
-$ java -jar target/mybatis-sample-0.0.1-SNAPSHOT-exec.jar
+java -jar target/mybatis-sample-0.0.1-SNAPSHOT-exec.jar
+```
+
+```
 2022-01-31 12:35:36.375  INFO 48677 --- [           main] o.s.nativex.NativeListener               : AOT mode disabled
 
   .   ____          _            __ _ _
