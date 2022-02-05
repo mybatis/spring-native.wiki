@@ -43,27 +43,21 @@ $ curl -s https://start.spring.io/starter.tgz\
 Open `pom.xml` file and adding mybatis-spring-native-core as dependency artifact.
 
 ```xml
-<dependencies>
-  <!-- Add -->
-  <dependency>
-    <groupId>org.mybatis.spring.native</groupId>
-    <artifactId>mybatis-spring-native-core</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
-  </dependency>
-</dependencies>
+<dependency>
+  <groupId>org.mybatis.spring.native</groupId>
+  <artifactId>mybatis-spring-native-core</artifactId>
+  <version>0.1.0-SNAPSHOT</version>
+</dependency>
 ```
 
 If you use the SNAPSHOT version, please add Sonatype OSS snapshot repository as follow:
 
 ```xml
-<repositories>
-  <!-- Add -->
-  <repository>
-    <id>sonatype-oss-snapshots</id>
-    <name>Sonatype OSS Snapshots Repository</name>
-   <url>https://oss.sonatype.org/content/repositories/snapshots</url>
-  </repository>
-</repositories>
+<repository>
+  <id>sonatype-oss-snapshots</id>
+  <name>Sonatype OSS Snapshots Repository</name>
+  <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+</repository>
 ```
 
 ### Create sql files
