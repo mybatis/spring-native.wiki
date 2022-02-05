@@ -9,6 +9,11 @@ You need to install [GraalVM](https://github.com/graalvm/graalvm-ce-builds/relea
 
 Also, you can use the Docker container for building following demo application.
 
+> **NOTE:**
+>
+>  4GB+ memory need to assign to Docker.
+
+
 Run the container.
 
 ```
