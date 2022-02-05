@@ -30,12 +30,12 @@ docker run -v $(pwd):/work -v $HOME/.m2:/root/.m2 -it -w /work \
 Create a Spring Boot standalone application for MyBatis + H2 Database using following command (or the [SPRING INITIALIZR UI](https://start.spring.io/#!groupId=com.example&artifactId=mybatis-sample&name=mybatis-sample&packageName=com.example.mybatissample&dependencies=mybatis,h2,native)).
 
 ```
-$ curl -s https://start.spring.io/starter.tgz\
-       -d name=mybatis-sample\
-       -d artifactId=mybatis-sample\
-       -d dependencies=mybatis,h2,native\
-       -d baseDir=mybatis-sample\
-       | tar -xzvf - && cd mybatis-sample
+curl -s https://start.spring.io/starter.tgz\
+     -d name=mybatis-sample\
+     -d artifactId=mybatis-sample\
+     -d dependencies=mybatis,h2,native\
+     -d baseDir=mybatis-sample\
+     | tar -xzvf - && cd mybatis-sample
 ```
 
 ### Adding mybatis-spring-native artifact
