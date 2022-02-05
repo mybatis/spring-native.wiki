@@ -11,13 +11,13 @@ Also, you can use the Docker container for building following demo application.
 
 > **NOTE:**
 >
->  4GB+ memory need to assign to Docker.
+> At least, 5GB+ memory need to assign to Docker. If occurred the `'Error: Image build request failed with exit status 137'`, please increase the memory size that assign to Docker.
 
 
 Run the container.
 
 ```
-docker run -v $HOME/.m2:/root/.m2 -it ghcr.io/graalvm/graalvm-ce:22.0.0.2 bash
+docker run -v $(pwd):/work -v $HOME/.m2:/root/.m2 -it ghcr.io/graalvm/graalvm-ce:22.0.0.2 bash
 ```
 
 Set `JAVA_HOME` and `GRAALVM_HOME`.
@@ -25,6 +25,12 @@ Set `JAVA_HOME` and `GRAALVM_HOME`.
 ```
 export JAVA_HOME=/opt/graalvm-ce-java17-22.0.0.2
 export GRAALVM_HOME=/opt/graalvm-ce-java17-22.0.0.2
+```
+
+Move work directory.
+
+```
+cd work
 ```
 
 ### Create a project
