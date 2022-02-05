@@ -7,6 +7,21 @@ You need to install [GraalVM](https://github.com/graalvm/graalvm-ce-builds/relea
 * `JAVA_HOME`
 * `GRAALVM_HOME`
 
+Also, you can use the Docker container for building following demo application.
+
+Run the container.
+
+```
+docker run -v $HOME/.m2:/root/.m2 -it ghcr.io/graalvm/graalvm-ce:22.0.0.2 bash
+```
+
+Set `JAVA_HOME` and `GRAALVM_HOME`.
+
+```
+export JAVA_HOME=/opt/graalvm-ce-java17-22.0.0.2
+export GRAALVM_HOME=/opt/graalvm-ce-java17-22.0.0.2
+```
+
 ### Create a project
 
 Create a Spring Boot standalone application for MyBatis + H2 Database using following command (or the [SPRING INITIALIZR UI](https://start.spring.io/#!groupId=com.example&artifactId=mybatis-sample&name=mybatis-sample&packageName=com.example.mybatissample&dependencies=mybatis,h2,native)).
@@ -17,7 +32,7 @@ $ curl -s https://start.spring.io/starter.tgz\
        -d artifactId=mybatis-sample\
        -d dependencies=mybatis,h2,native\
        -d baseDir=mybatis-sample\
-       | tar -xzvf -
+       | tar -xzvf - && cd mybatis-sample
 ```
 
 ### Adding mybatis-spring-native artifact
