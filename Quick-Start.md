@@ -19,14 +19,10 @@ Also, you can use the Docker container for building following demo application.
 Run the container.
 
 ```
-docker run -v $(pwd):/work -v $HOME/.m2:/root/.m2 -it -w /work ghcr.io/graalvm/graalvm-ce:22.0.0.2 bash
-```
-
-Set `JAVA_HOME` and `GRAALVM_HOME`.
-
-```
-export JAVA_HOME=/opt/graalvm-ce-java17-22.0.0.2
-export GRAALVM_HOME=/opt/graalvm-ce-java17-22.0.0.2
+docker run -v $(pwd):/work -v $HOME/.m2:/root/.m2 -it -w /work \
+  -e JAVA_HOME=/opt/graalvm-ce-java17-22.0.0.2 \
+  -e GRAALVM_HOME=/opt/graalvm-ce-java17-22.0.0.2 \
+  ghcr.io/graalvm/graalvm-ce:22.0.0.2 bash
 ```
 
 ### Create a project
