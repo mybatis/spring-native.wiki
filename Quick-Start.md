@@ -22,6 +22,7 @@ Run the container.
 docker run -v $(pwd):/work -v $HOME/.m2:/root/.m2 -it -w /work \
   -e JAVA_HOME=/opt/graalvm-ce-java17-22.0.0.2 \
   -e GRAALVM_HOME=/opt/graalvm-ce-java17-22.0.0.2 \
+　　　　-e LANG=C.utf8　\
   ghcr.io/graalvm/graalvm-ce:22.0.0.2 bash
 ```
 
