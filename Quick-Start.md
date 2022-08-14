@@ -20,10 +20,10 @@ Run the container.
 
 ```
 docker run -v $(pwd):/work -v $HOME/.m2:/root/.m2 -it -w /work \
-  -e JAVA_HOME=/opt/graalvm-ce-java17-22.1.0 \
-  -e GRAALVM_HOME=/opt/graalvm-ce-java17-22.1.0 \
+  -e JAVA_HOME=/opt/graalvm-ce-java17-22.2.0 \
+  -e GRAALVM_HOME=/opt/graalvm-ce-java17-22.2.0 \
   -e LANG=C.utf8　\
-  ghcr.io/graalvm/graalvm-ce:22.1.0 bash
+  ghcr.io/graalvm/graalvm-ce:22.2.0 bash
 ```
 
 ### Create a project
